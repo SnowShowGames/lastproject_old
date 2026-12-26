@@ -1,0 +1,181 @@
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тестовая версия страницы проекта</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--тут шапка страницы-->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">DEV<span>CORE</span></a>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Открыть меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!--навигация по меню, для телефона и пк-->
+            <nav class="nav" idid="mainNav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">О компании</a></li>
+                    <!--выпадающее меню-->>
+                    <li class="nav__item nav__item--dropdown">
+                        <button class="nav__link nav__dropdown-toogle" type="button" aria-expanded="false">
+                            Услуги<span class="arrow">▾</span>
+                        </button>
+                        <ul class="dropdown">
+                            <li><a href="#services" class="dropdown__link">Веб-разработка</a></li>
+                            <li><a href="#services" class="dropdown__link">UI/UX Дизайн</a></li>
+                            <li><a href="#services" class="dropdown__link">Мобильные приложения</a></li>
+                            <li><a href="#services" class="dropdown__link">Техническая поддержка</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav__item"><a href="#portfolio" class="nav__link">Кейсы</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link nav__link--cta">Связаться с нами</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!--главный экран, с видео и всем остальным-->>
+    <section class="hero">
+        <video class="hero__video" autoplay muted loop playsinline poster="poster.jpg">
+            <source src="video.mp4" type="video/mp4">
+            Ваш браузер не поддерживает встроенные видео.
+        </video>
+        <div class="hero__overlay"></div>
+
+        <div class="container hero__content">
+            <h1 class="hero__title">Создаём быстрые и адаптивные веб-сервисы</h1>
+            <p class="hero__subtitle">Проектируем интерфейсы по принципу mobile-first, пишем чистый код и запускаем проекты в срок.</p>
+            <a href="#contact" class="btn btn--primary">Обсудить проект</a>
+        </div>
+    </section>
+    <!--блок приемуществ-->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section__title">Почему выбирают нас</h2>
+            <div class="grid-cards">
+                <article class="card">
+                    <div class="card__num">01</div>
+                    <h3 class="card__title">Mobile-First подход</h3>
+                    <p class="card__text">Идеальное отображение на смартфонах, планшетах и широкоформатных мониторах.</p>
+                </article>
+                <article class="card">
+                    <div class="card__num">02</div>
+                    <h3 class="card__title">Высокая скорость</h3>
+                    <p class="card__text">Оптимизированная загрузка скриптов, шрифтов и медиафайлов без лишних библиотек.</p>
+                </article>
+                <article class="card">
+                    <div class="card__num">03</div>
+                    <h3 class="card__title">Чистая архитектура</h3>
+                    <p class="card__text">Семантическая вёрстка по БЭМ и модульный JavaScript для лёгкого масштабирования.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!--слайдер-->
+    <section class="section section--alt" id="portfolio">
+        <div class="container">
+            <div class="slider-header">
+                <h2 class="section__title">Реализованные проекты</h2>
+                <div class="slider-controls">
+                    <button class="slider-btn" id="prevSlide" aria-label="Предыдущий слайд">←</button>
+                    <button class="slider-btn" id="nextSlide" aria-label="Следующий слайд">→</button>
+                </div>
+            </div>
+
+            <div class="slider" id="projectSlider">
+                <div class="slider__track" id="sliderTrack">
+                    <!-- Слайд 1 -->
+                    <div class="slide">
+                        <div class="slide__badge">E-Commerce</div>
+                        <h3 class="slide__title">Маркетплейс электроники TechStore</h3>
+                        <p class="slide__desc">Разработка адаптивного каталога с мгновенной фильтрацией товаров и корзиной.</p>
+                    </div>
+                    <!-- Слайд 2 -->
+                    <div class="slide">
+                        <div class="slide__badge">FinTech</div>
+                        <h3 class="slide__title">Личный кабинет инвестора FinPulse</h3>
+                        <p class="slide__desc">Интерактивные графики доходности, тёмная тема и повышенная безопасность.</p>
+                    </div>
+                    <!-- Слайд 3 -->
+                    <div class="slide">
+                        <div class="slide__badge">EdTech</div>
+                        <h3 class="slide__title">Образовательная платформа CodeLab</h3>
+                        <p class="slide__desc">Система интерактивных тренажёров и трекинга прогресса студентов.</p>
+                    </div>
+                    <!-- Слайд 4 -->
+                    <div class="slide">
+                        <div class="slide__badge">SaaS</div>
+                        <h3 class="slide__title">CRM-система для логистики TrackFlow</h3>
+                        <p class="slide__desc">Отслеживание грузов в реальном времени и автоматическая генерация накладных.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+    </section>
+    <!--форма обратной связи-->
+    <section class="section" id="contact">
+        <div class="container container--narrow">
+            <h2 class="section__title">Оставить заявку</h2>
+            <p class="section__desc">Заполните форму, и мы свяжемся с вами в течение рабочего дня.</p>
+            <!--ждёмс эндпоинт,одно из 3-->
+            <form class="form" id="contactForm" data-endpoint="эндпоинт">
+                <div class="form__group">
+                    <label for="userName" class="form__label">Ваше имя *</label>
+                    <input type="text" id="userName" name="name" class="form__input" placeholder="Иван Иванов" required>
+                </div>
+
+                <div class="form__group">
+                    <label for="userEmail" class="form__label">Email *</label>
+                    <input type="email" id="userEmail" name="email" class="form__input" placeholder="name@example.com" required>
+                </div>
+
+                <div class="form__group">
+                    <label for="userPhone" class="form__label">Телефон</label>
+                    <input type="tel" id="userPhone" name="phone" class="form__input" placeholder="+7 (999) 000-00-00">
+                </div>
+
+                <div class="form__group">
+                    <label for="userMessage" class="form__label">Задача</label>
+                    <textarea id="userMessage" name="message" rows="4" class="form__input" placeholder="Кратко опишите ваш проект..."></textarea>
+                </div>
+
+                <label class="form__checkbox">
+                    <input type="checkbox" name="consent" required>
+                    <span>Согласен на обработку персональных данных</span>
+                </label>
+
+                <button type="submit" class="btn btn--primary btn--full" id="submitBtn">Отправить заявку</button>
+
+                <!--блок уведомления об отправке-->
+                <div class="form__status" id="formStatus" role="alert" aria-live="polite"></div>
+            </form>
+        </div>
+    </section>
+    <!--подвал-->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© 2026 DEVCORE Studio. Учебный проект по Web-разработке.</p>
+            <a href="#" class="footer__top">Наверх ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script><footer class="footer">
+        <div class="container footer__inner">
+            <p>© 2026 DEVCORE Studio. Учебный проект по Web-разработке.</p>
+            <a href="#" class="footer__top">Наверх ↑</a>
+        </div>
+    </footer>
+    <!--скрипт js-->>
+    <script src="script.js"></script>
+</body>
+</html>
